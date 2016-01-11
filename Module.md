@@ -4,7 +4,7 @@
 **Markername/s**   
 Type: Array   
 Desc: This array collects all the defined RBU-Zones, that can be simple invisible markers   
-Example: ['marker1', 'marker2']  
+Example: marker1, marker2  
   
 **Hearing of the AI**   
 Type: Number   
